@@ -10,6 +10,8 @@ Bonus: Can you do this in one pass?
 from typing import List
 
 
+import utils.transport
+import utils.session
 def check_target_sum(arr: List[int], target: int) -> bool:
     # using hash list to store the previously seen values to get access to them in O(1)
     previous = set()
